@@ -1,0 +1,112 @@
+/*==================================
+      LOGIN - PROYECTO SVP
+==================================*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(135deg, #005FA3, #1976D2);
+    font-family: 'Poppins', sans-serif;
+}
+
+.contenedor-login {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-box {
+    background: white;
+    width: 430px;
+    padding: 45px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .20);
+    text-align: center;
+}
+
+.logo-login {
+    width: 180px;
+    margin-bottom: 20px;
+}
+
+.login-box h1 {
+    color: #005FA3;
+    margin-bottom: 10px;
+}
+
+.login-box h2 {
+    font-size: 20px;
+    color: #4CAF50;
+    margin-bottom: 20px;
+}
+
+.login-box p {
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.login-box label {
+    display: block;
+    text-align: left;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.login-box input[type=text],
+.login-box input[type=password] {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.recordar {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+button {
+    width: 100%;
+    margin-top: 30px;
+    padding: 16px;
+    background: #005FA3;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #0078d4;
+}
+
+.enlaces {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.enlaces a {
+    color: #005FA3;
+    text-decoration: none;
+}
+
+.volver {
+    display: inline-block;
+    margin-top: 30px;
+    text-decoration: none;
+    color: #555;
+}

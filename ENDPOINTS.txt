@@ -1,0 +1,35 @@
+===================================================================
+DOCUMENTACIÓN DE ENDPOINTS - PROYECTO SVP (SISTEMA DE VISUALIZACIÓN)
+EVIDENCIA: GA7-220501096-AA5-EV02
+===================================================================
+
+1. REGISTRO DE USUARIOS
+- URL: http://localhost/php_loginSVP/api_signup.php
+- Método: POST
+- Headers: Content-Type: application/json
+- Body (raw JSON):
+  {
+    "cedula": "1098765432",
+    "nombre": "Prueba Postman",
+    "cargo": "Operador",
+    "password": "Password123"
+  }
+- Respuestas esperadas:
+  * 201 Created: Usuario registrado exitosamente.
+  * 409 Conflict: La cédula ya se encuentra registrada.
+
+-------------------------------------------------------------------
+
+2. AUTENTICACIÓN / INICIO DE SESIÓN
+- URL: http://localhost/php_loginSVP/api_login.php
+- Método: POST
+- Headers: Content-Type: application/json
+- Body (raw JSON):
+  {
+    "cedula": "1098765432",
+    "password": "Password123"
+  }
+- Respuestas esperadas:
+  * 200 OK: Autenticación satisfactoria (Retorna datos del usuario).
+  * 401 Unauthorized: Contraseña incorrecta.
+  * 404 Not Found: El usuario no existe.
